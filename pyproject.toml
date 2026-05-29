@@ -1,0 +1,21 @@
+[project]
+name = "iagro"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "onnx>=1.21.0",
+    "onnxruntime>=1.26.0",
+    "opencv-python>=4.13.0.92",
+    "pandas>=3.0.3",
+    "pycocotools>=2.0.11",
+    "pydantic>=2.13.4",
+    "scikit-learn>=1.8.0",
+    "torch>=2.12.0",
+    "torchvision>=0.27.0",
+]
+
+[tool.uv.sources]
+segment-anything = { git = "https://github.com/facebookresearch/segment-anything.git" }
